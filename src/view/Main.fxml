@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.MainController"
+            style="-fx-background-color: linear-gradient(to bottom right, #eef2f7, #dfe7ef);">
+
+    <!-- HEADER (IDENTIQUE AU LOGIN) -->
+    <top>
+        <HBox alignment="CENTER"
+              style="-fx-background-color: linear-gradient(to right, #6a11cb, #2575fc);
+                     -fx-padding: 22;">
+            <Label text="AIGLE INTERNATIONAL"
+                   style="-fx-text-fill: white;
+                          -fx-font-size: 26;
+                          -fx-font-weight: bold;"/>
+        </HBox>
+    </top>
+
+    <!-- CONTENU -->
+    <center>
+        <HBox spacing="20">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <!-- SIDEBAR -->
+            <VBox spacing="12"
+                  prefWidth="240"
+                  style="-fx-background-color: linear-gradient(to bottom, #6a11cb, #2575fc);
+                         -fx-background-radius: 18;
+                         -fx-padding: 25;">
+
+                <Label text="Gestion Interventions"
+                       wrapText="true"
+                       style="-fx-text-fill: white;
+                              -fx-font-size: 18;
+                              -fx-font-weight: bold;
+                              -fx-padding: 0 0 15 0;"/>
+
+                <Button fx:id="btnDashboard" text="🏠 Dashboard" maxWidth="Infinity"
+                        style="-fx-background-color: transparent;
+                               -fx-text-fill: white;
+                               -fx-font-size: 14;
+                               -fx-font-weight: bold;
+                               -fx-alignment: CENTER_LEFT;
+                               -fx-padding: 12 16;
+                               -fx-background-radius: 12;
+                               -fx-cursor: hand;"/>
+
+                <Button fx:id="btnInterventions" text="🛠 Interventions" maxWidth="Infinity"
+                        style="-fx-background-color: transparent;
+                               -fx-text-fill: white;
+                               -fx-font-size: 14;
+                               -fx-font-weight: bold;
+                               -fx-alignment: CENTER_LEFT;
+                               -fx-padding: 12 16;
+                               -fx-background-radius: 12;
+                               -fx-cursor: hand;"/>
+
+                <Button fx:id="btnTechniciens" text="👷 Techniciens" maxWidth="Infinity"
+                        style="-fx-background-color: transparent;
+                               -fx-text-fill: white;
+                               -fx-font-size: 14;
+                               -fx-font-weight: bold;
+                               -fx-alignment: CENTER_LEFT;
+                               -fx-padding: 12 16;
+                               -fx-background-radius: 12;
+                               -fx-cursor: hand;"/>
+
+                <Button fx:id="btnStagiaires" text="🎓 Stagiaires" maxWidth="Infinity"
+                        style="-fx-background-color: transparent;
+                               -fx-text-fill: white;
+                               -fx-font-size: 14;
+                               -fx-font-weight: bold;
+                               -fx-alignment: CENTER_LEFT;
+                               -fx-padding: 12 16;
+                               -fx-background-radius: 12;
+                               -fx-cursor: hand;"/>
+
+                <Button fx:id="btnNotifications" text="🔔 Notifications" maxWidth="Infinity"
+                        style="-fx-background-color: transparent;
+                               -fx-text-fill: white;
+                               -fx-font-size: 14;
+                               -fx-font-weight: bold;
+                               -fx-alignment: CENTER_LEFT;
+                               -fx-padding: 12 16;
+                               -fx-background-radius: 12;
+                               -fx-cursor: hand;"/>
+
+                <Region VBox.vgrow="ALWAYS"/>
+
+                <Button fx:id="btnLogout"
+                        text="Déconnexion"
+                        maxWidth="Infinity"
+                        style="-fx-background-color: #E74C3C;
+                               -fx-text-fill: white;
+                               -fx-font-weight: bold;
+                               -fx-background-radius: 12;
+                               -fx-padding: 12;
+                               -fx-cursor: hand;"/>
+            </VBox>
+
+            <!-- ZONE CENTRALE -->
+            <StackPane fx:id="contentPane"
+                       HBox.hgrow="ALWAYS"
+                       style="-fx-background-color: rgba(255,255,255,0.96);
+                              -fx-background-radius: 18;
+                              -fx-padding: 25;
+                              -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 25, 0.3, 0, 8);"/>
+        </HBox>
+    </center>
+
+</BorderPane>

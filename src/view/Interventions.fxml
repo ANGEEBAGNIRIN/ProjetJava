@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns="http://javafx.com/javafx/25.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controller.InterventionsController"
+      spacing="15"
+      style="-fx-padding:15; -fx-background-color:#F9F9F9;">
+
+    <!-- Formulaire interventions -->
+    <VBox spacing="10">
+        <HBox spacing="10">
+            <TextField fx:id="txtClientNom" promptText="Nom du client" HBox.hgrow="ALWAYS"/>
+            <TextField fx:id="txtClientTel" promptText="Téléphone" HBox.hgrow="ALWAYS"/>
+            <TextField fx:id="txtLieu" promptText="Lieu" HBox.hgrow="ALWAYS"/>
+        </HBox>
+
+        <HBox spacing="10">
+            <TextField fx:id="txtProbleme" promptText="Problème rencontré" HBox.hgrow="ALWAYS"/>
+            <TextField fx:id="txtSolution" promptText="Solution proposée" HBox.hgrow="ALWAYS"/>
+        </HBox>
+
+        <HBox spacing="10">
+            <ComboBox fx:id="comboStatut" promptText="Statut" prefWidth="180"/>
+            <ComboBox fx:id="comboTechnicien" promptText="Technicien" HBox.hgrow="ALWAYS"/>
+            <DatePicker fx:id="dateIntervention" promptText="Date"/>
+        </HBox>
+
+        <!-- Boutons d'action -->
+        <HBox spacing="10">
+            <Button fx:id="btnAjouter" text="Ajouter" style="-fx-background-color: #28a745; -fx-text-fill: white; -fx-font-weight: bold;"/>
+            <Button fx:id="btnModifier" text="Modifier" style="-fx-background-color: #ffc107; -fx-text-fill: black; -fx-font-weight: bold;"/>
+            <Button fx:id="btnSupprimer" text="Supprimer" style="-fx-background-color: #dc3545; -fx-text-fill: white; -fx-font-weight: bold;"/>
+            <Button fx:id="btnEnvoyer" text="Envoyer" style="-fx-background-color: #007bff; -fx-text-fill: white; -fx-font-weight: bold;"/>
+            <Button fx:id="btnExporterCSV" text="Exporter CSV" style="-fx-background-color: #17a2b8; -fx-text-fill: white;"/>
+            <Button fx:id="btnImporterCSV" text="Importer CSV" style="-fx-background-color: #6c757d; -fx-text-fill: white;"/>
+            <Button fx:id="btnImprimer" text="Imprimer" style="-fx-background-color: #343a40; -fx-text-fill: white;"/>
+        </HBox>
+    </VBox>
+
+    <!-- Table des interventions -->
+    <TableView fx:id="tableInterventions" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colClient" text="Client"/>
+            <TableColumn fx:id="colTel" text="Téléphone"/>
+            <TableColumn fx:id="colLieu" text="Lieu"/>
+            <TableColumn fx:id="colProbleme" text="Problème"/>
+            <TableColumn fx:id="colSolution" text="Solution"/>
+            <TableColumn fx:id="colStatut" text="Statut"/>
+            <TableColumn fx:id="colTechnicien" text="Technicien"/>
+            <TableColumn fx:id="colDate" text="Date"/>
+        </columns>
+    </TableView>
+</VBox>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns="http://javafx.com/javafx/25.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controller.NotificationsController"
+      spacing="15"
+      style="-fx-padding:15; -fx-background-color:#FFF8DC;">
+
+    <!-- Boutons action -->
+    <HBox spacing="10">
+        <Button fx:id="btnMarquerLues" text="Marquer lues" style="-fx-background-color:#28a745; -fx-text-fill:white; -fx-font-weight:bold;"/>
+        <Button fx:id="btnSupprimer" text="Supprimer" style="-fx-background-color:#dc3545; -fx-text-fill:white; -fx-font-weight:bold;"/>
+        <Button fx:id="btnActualiser" text="Actualiser" style="-fx-background-color:#007bff; -fx-text-fill:white; -fx-font-weight:bold;"/>
+    </HBox>
+
+    <!-- Table notifications -->
+    <TableView fx:id="tableNotifications" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colExpediteur" text="Expéditeur" prefWidth="120"/>
+            <TableColumn fx:id="colMessage" text="Message complet" prefWidth="400"/>
+            <TableColumn fx:id="colDate" text="Date" prefWidth="150"/>
+        </columns>
+    </TableView>
+</VBox>

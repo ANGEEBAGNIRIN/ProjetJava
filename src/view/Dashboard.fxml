@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/25.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controller.DashboardController"
+      spacing="15"
+      style="-fx-padding:15; -fx-background-color:#F9F9F9;">
+
+    <Label fx:id="totalInterventionsLabel" text="Total interventions : 0"
+           style="-fx-font-size:18px; -fx-font-weight:bold; -fx-text-fill:#333;"/>
+
+    <BarChart fx:id="interventionBarChart" title="Interventions par technicien" prefHeight="250"
+              style="-fx-bar-fill: #2575fc;">
+        <xAxis>
+            <CategoryAxis fx:id="categoryAxis" label="Technicien"/>
+        </xAxis>
+        <yAxis>
+            <NumberAxis label="Nombre d'interventions"/>
+        </yAxis>
+    </BarChart>
+
+    <PieChart fx:id="interventionPieChart" title="Répartition par statut" prefHeight="250"/>
+</VBox>
